@@ -2,6 +2,59 @@
 All notable changes to this project will be documented in this file. See [conventional commits](https://www.conventionalcommits.org/) for commit guidelines.
 
 - - -
+## [1.0.6](https://github.com/wittdennis/ansible-role-alpine-distro-upgrade/compare/0cd8aae263e4144e79fb8e439caff1f2a497363e..1.0.6) - 2026-12-04
+#### Bug Fixes
+- (**deps**) update alpine docker tag to v3.25 - ([9fc06f7](https://github.com/wittdennis/ansible-role-alpine-distro-upgrade/commit/9fc06f778af8bdbc0e93b0f382ab4bffa7dd68f6)) - wittdennis-renovate[bot]
+#### Continuous Integration
+- (**deps**) update wittdennis/pipelines action to v2.0.77 - ([67159f8](https://github.com/wittdennis/ansible-role-alpine-distro-upgrade/commit/67159f89264bd3cda0c2b55dffc359d188ae19b0)) - wittdennis-renovate[bot]
+- (**deps**) update wittdennis/pipelines action to v2.0.76 - ([814a295](https://github.com/wittdennis/ansible-role-alpine-distro-upgrade/commit/814a29550e23f176d77917a65e2e3ae0b995682e)) - wittdennis-renovate[bot]
+- (**deps**) update wittdennis/pipelines action to v2.0.75 - ([bd8632d](https://github.com/wittdennis/ansible-role-alpine-distro-upgrade/commit/bd8632deb9c684d5afa048740023d904674bf2eb)) - wittdennis-renovate[bot]
+- (**deps**) update wittdennis/pipelines action to v2.0.74 - ([2540e23](https://github.com/wittdennis/ansible-role-alpine-distro-upgrade/commit/2540e23e2556dd9c4d96e8e299b724c57d72e0fd)) - wittdennis-renovate[bot]
+- (**deps**) update wittdennis/pipelines action to v2.0.73 - ([52d836f](https://github.com/wittdennis/ansible-role-alpine-distro-upgrade/commit/52d836fea8e58a85a1c3fd1337b0c136215e8ab4)) - wittdennis-renovate[bot]
+- (**deps**) update wittdennis/pipelines action to v2.0.72 - ([62d7937](https://github.com/wittdennis/ansible-role-alpine-distro-upgrade/commit/62d79371466aa5ef6b8d75fe8bee83e32305a6e1)) - wittdennis-renovate[bot]
+- (**deps**) update wittdennis/pipelines action to v2.0.71 - ([0991a81](https://github.com/wittdennis/ansible-role-alpine-distro-upgrade/commit/0991a81294b63c6972ceb22ceca63d9a5daef88a)) - wittdennis-renovate[bot]
+- (**deps**) update wittdennis/pipelines action to v2.0.70 - ([c88a7e5](https://github.com/wittdennis/ansible-role-alpine-distro-upgrade/commit/c88a7e5de5cbd725e947a906d66ee95246a18407)) - wittdennis-renovate[bot]
+- (**deps**) update wittdennis/pipelines action to v2.0.69 - ([5904942](https://github.com/wittdennis/ansible-role-alpine-distro-upgrade/commit/5904942a5544062c977b63f4de014ee985cfd3bb)) - wittdennis-renovate[bot]
+- (**deps**) update wittdennis/pipelines action to v2.0.68 - ([b27ef4a](https://github.com/wittdennis/ansible-role-alpine-distro-upgrade/commit/b27ef4a96849e235ac8d907b9a257ee15bf494da)) - wittdennis-renovate[bot]
+- (**deps**) update wittdennis/pipelines action to v2.0.67 - ([8dd82e7](https://github.com/wittdennis/ansible-role-alpine-distro-upgrade/commit/8dd82e750c63fe9133a566a90a607bd9b6c81ed6)) - wittdennis-renovate[bot]
+- (**deps**) update wittdennis/pipelines action to v2.0.66 - ([97dc997](https://github.com/wittdennis/ansible-role-alpine-distro-upgrade/commit/97dc997961d6adfc948ffc14a3ce483aca1bee4a)) - wittdennis-renovate[bot]
+- (**deps**) update wittdennis/pipelines action to v2.0.65 - ([0736020](https://github.com/wittdennis/ansible-role-alpine-distro-upgrade/commit/07360201ad085e3672234ee1bf376f6669873481)) - wittdennis-renovate[bot]
+- (**deps**) update wittdennis/pipelines action to v2.0.64 - ([383a1a5](https://github.com/wittdennis/ansible-role-alpine-distro-upgrade/commit/383a1a51fa845500f90560bf6289f2b27333c699)) - wittdennis-renovate[bot]
+- (**deps**) update wittdennis/pipelines action to v2.0.63 - ([3710cc5](https://github.com/wittdennis/ansible-role-alpine-distro-upgrade/commit/3710cc5c2fb1d5bcfbdb573166901569f867d4a3)) - wittdennis-renovate[bot]
+- (**deps**) update wittdennis/pipelines action to v2.0.62 - ([cf011ad](https://github.com/wittdennis/ansible-role-alpine-distro-upgrade/commit/cf011add57c96a6c3eccae0427106200e46fd13b)) - wittdennis-renovate[bot]
+- (**deps**) update wittdennis/pipelines action to v2.0.61 - ([7a4f445](https://github.com/wittdennis/ansible-role-alpine-distro-upgrade/commit/7a4f4455e068c5c1274c057c825b9e1cb400da4f)) - wittdennis-renovate[bot]
+- (**deps**) update wittdennis/pipelines action to v2.0.60 - ([268766b](https://github.com/wittdennis/ansible-role-alpine-distro-upgrade/commit/268766bc7149e20605c3983ed725ba37ad4e1e0b)) - wittdennis-renovate[bot]
+- (**deps**) update wittdennis/pipelines action to v2.0.59 - ([6d01817](https://github.com/wittdennis/ansible-role-alpine-distro-upgrade/commit/6d018171bc1e627b58661e9e34e8872bf5564b3e)) - wittdennis-renovate[bot]
+- (**deps**) update wittdennis/pipelines action to v2.0.58 - ([c6e6131](https://github.com/wittdennis/ansible-role-alpine-distro-upgrade/commit/c6e6131363bd878cdd687b40c83128508b5af035)) - wittdennis-renovate[bot]
+- (**deps**) update wittdennis/pipelines action to v2.0.57 - ([c57c8d9](https://github.com/wittdennis/ansible-role-alpine-distro-upgrade/commit/c57c8d9c8dee37f2c064362c7254d584a522ea75)) - wittdennis-renovate[bot]
+- (**deps**) update wittdennis/pipelines action to v2.0.56 - ([7fabf97](https://github.com/wittdennis/ansible-role-alpine-distro-upgrade/commit/7fabf973286af8d4e14fe47a208374ac4ad2fccb)) - wittdennis-renovate[bot]
+- (**deps**) update wittdennis/pipelines action to v2.0.54 - ([2e3d528](https://github.com/wittdennis/ansible-role-alpine-distro-upgrade/commit/2e3d5284a8b0b99bb23a133e8d0d59efd4e50184)) - wittdennis-renovate[bot]
+- (**deps**) update wittdennis/pipelines action to v2.0.53 - ([a71b4e5](https://github.com/wittdennis/ansible-role-alpine-distro-upgrade/commit/a71b4e5544c54e2fea736005e29847ae700876dc)) - wittdennis-renovate[bot]
+- (**deps**) update wittdennis/pipelines action to v2.0.52 - ([eefacb8](https://github.com/wittdennis/ansible-role-alpine-distro-upgrade/commit/eefacb8a301a39e1914126a5cffe9a115d820098)) - wittdennis-renovate[bot]
+- (**deps**) update wittdennis/pipelines action to v2.0.50 - ([3309b7a](https://github.com/wittdennis/ansible-role-alpine-distro-upgrade/commit/3309b7aef02319ba7e396466635f18a075a31f69)) - wittdennis-renovate[bot]
+- (**deps**) update wittdennis/pipelines action to v2.0.49 - ([062d8ac](https://github.com/wittdennis/ansible-role-alpine-distro-upgrade/commit/062d8ac3ab058ce0da78261d1f19a5b60ecad53e)) - wittdennis-renovate[bot]
+- (**deps**) update wittdennis/pipelines action to v2.0.48 - ([2dc01ee](https://github.com/wittdennis/ansible-role-alpine-distro-upgrade/commit/2dc01ee4fbbcff277415f7481d1e7e7f08a1ff70)) - wittdennis-renovate[bot]
+- (**deps**) update wittdennis/pipelines action to v2.0.47 - ([d784148](https://github.com/wittdennis/ansible-role-alpine-distro-upgrade/commit/d784148da16ea33fa0c5832a18f96d5587c045a3)) - wittdennis-renovate[bot]
+- (**deps**) update wittdennis/pipelines action to v2.0.46 - ([f88cbb6](https://github.com/wittdennis/ansible-role-alpine-distro-upgrade/commit/f88cbb6d6e7dbb775ae3f728f21ba197dacf1e23)) - wittdennis-renovate[bot]
+- (**deps**) update wittdennis/pipelines action to v2.0.45 - ([9cc1448](https://github.com/wittdennis/ansible-role-alpine-distro-upgrade/commit/9cc1448e3eca7f79d6e74f8480da151ffd44ae9c)) - wittdennis-renovate[bot]
+- (**deps**) update wittdennis/pipelines action to v2.0.44 - ([02d2b05](https://github.com/wittdennis/ansible-role-alpine-distro-upgrade/commit/02d2b05df2563c5980a04f51464c96ef1c05f581)) - wittdennis-renovate[bot]
+- (**deps**) update wittdennis/pipelines action to v2.0.43 - ([58f0185](https://github.com/wittdennis/ansible-role-alpine-distro-upgrade/commit/58f0185fe3f5b1f4832ab7fdfd054e6a5c194423)) - wittdennis-renovate[bot]
+#### Miscellaneous Chores
+- (**deps**) update dependency community.general to v14.1.0 - ([bb4a27b](https://github.com/wittdennis/ansible-role-alpine-distro-upgrade/commit/bb4a27b04007e4f7ccd117c0e8094aca6d71c790)) - wittdennis-renovate[bot]
+- (**deps**) update pre-commit hook ansible-community/ansible-lint to v26.11.1 - ([f4c06bd](https://github.com/wittdennis/ansible-role-alpine-distro-upgrade/commit/f4c06bd3b8017714b37ebe2e7a1b2bb577358e94)) - wittdennis-renovate[bot]
+- (**deps**) update dependency community.general to v14.0.1 - ([0bc614f](https://github.com/wittdennis/ansible-role-alpine-distro-upgrade/commit/0bc614fdf549e9e1480eb9c61041f42ab38fc2fb)) - wittdennis-renovate[bot]
+- (**deps**) update pre-commit hook ansible-community/ansible-lint to v26.11.0 - ([8d36bca](https://github.com/wittdennis/ansible-role-alpine-distro-upgrade/commit/8d36bca9264b227a852c3107d93306dd07845664)) - wittdennis-renovate[bot]
+- (**deps**) update dependency community.general to v14 - ([47534ea](https://github.com/wittdennis/ansible-role-alpine-distro-upgrade/commit/47534eacda8cdde31f96e3044591c97305174d03)) - wittdennis-renovate[bot]
+- (**deps**) update pre-commit hook ansible-community/ansible-lint to v26.10.1 - ([733d90d](https://github.com/wittdennis/ansible-role-alpine-distro-upgrade/commit/733d90d11441e41a0bc48d57c9ff4d4fc1d8e75b)) - wittdennis-renovate[bot]
+- (**deps**) update pre-commit hook ansible-community/ansible-lint to v26.10.0 - ([a61e060](https://github.com/wittdennis/ansible-role-alpine-distro-upgrade/commit/a61e06064ee6a3831d7f63dfed137c50db8d1294)) - wittdennis-renovate[bot]
+- (**deps**) update dependency community.general to v13.5.0 - ([bd1fa31](https://github.com/wittdennis/ansible-role-alpine-distro-upgrade/commit/bd1fa31650864c9f055c89372e8bde80571e6d83)) - wittdennis-renovate[bot]
+- (**deps**) update pre-commit hook ansible-community/ansible-lint to v26.9.0 - ([192171a](https://github.com/wittdennis/ansible-role-alpine-distro-upgrade/commit/192171a9a8c82d3ef25a9c922fa83d8a32f332dd)) - wittdennis-renovate[bot]
+- (**deps**) update dependency community.general to v13.4.0 - ([9991394](https://github.com/wittdennis/ansible-role-alpine-distro-upgrade/commit/9991394a30470172cee764289a8d380f0ed1ee31)) - wittdennis-renovate[bot]
+- (**deps**) update pre-commit hook ansible-community/ansible-lint to v26.8.0 - ([227af68](https://github.com/wittdennis/ansible-role-alpine-distro-upgrade/commit/227af6845ab0b27132d834a4e4e25fe8ee149155)) - wittdennis-renovate[bot]
+- (**deps**) update dependency community.general to v13.3.0 - ([0cd8aae](https://github.com/wittdennis/ansible-role-alpine-distro-upgrade/commit/0cd8aae263e4144e79fb8e439caff1f2a497363e)) - wittdennis-renovate[bot]
+
+- - -
+
 ## [1.0.5](https://github.com/wittdennis/ansible-role-alpine-distro-upgrade/compare/8a7d60811f731456ca3e84df46b72454c3e717e8..1.0.5) - 2026-08-03
 #### Bug Fixes
 - remove async from raw task - ([decb89b](https://github.com/wittdennis/ansible-role-alpine-distro-upgrade/commit/decb89b0ba166deb4617715031b13f050224ea68)) - Dennis Witt
