@@ -23,15 +23,36 @@
     upgrade: true
     available: true
 
+- name: Record boot id before reboot # noqa: no-handler
+  when: alpine_package_upgrade.changed
+  register: alpine_boot_id_before
+  changed_when: false
+  ansible.builtin.raw: cat /proc/sys/kernel/random/boot_id
+
 - name: Sync and reboot # noqa: no-changed-when no-handler
   become: true
   when: alpine_package_upgrade.changed
   # raw (not the reboot module) so this survives a distro upgrade replacing Python.
   # Backgrounded so the command returns before the connection drops (raw has no async).
-  ansible.builtin.raw: sync && (sleep 2 && reboot) &
+  # The become TTY hangs up on return; SIGHUP is ignored before forking so the child inherits
+  # it without a race.
+  ansible.builtin.raw: trap '' HUP; sync && (sleep 2 && reboot) >/dev/null 2>&1 &
 
 - name: Wait for system to come back online # noqa: no-handler
   when: alpine_package_upgrade.changed
   ansible.builtin.wait_for_connection:
     delay: 15
     timeout: 300
+
+- name: Record boot id after reboot # noqa: no-handler
+  when: alpine_package_upgrade.changed
+  register: alpine_boot_id_after
+  changed_when: false
+  ansible.builtin.raw: cat /proc/sys/kernel/random/boot_id
+
+- name: Assert system rebooted # noqa: no-handler
+  when: alpine_package_upgrade.changed
+  ansible.builtin.assert:
+    that: alpine_boot_id_before.stdout | trim != alpine_boot_id_after.stdout | trim
+    fail_msg: Boot id unchanged, the reboot did not happen.
+    quiet: true
