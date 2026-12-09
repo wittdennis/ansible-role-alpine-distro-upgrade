@@ -2,6 +2,16 @@
 All notable changes to this project will be documented in this file. See [conventional commits](https://www.conventionalcommits.org/) for commit guidelines.
 
 - - -
+## [1.0.7](https://github.com/wittdennis/ansible-role-alpine-distro-upgrade/compare/fdaa2f6dc0a794f44396f8add4bd45c480adbd1a..1.0.7) - 2026-12-09
+#### Bug Fixes
+- survive tty hangup on reboot and verify boot id - ([08d1f09](https://github.com/wittdennis/ansible-role-alpine-distro-upgrade/commit/08d1f09f6842087c5c6c6ce8ccc3f55720034b39)) - Dennis Witt
+#### Continuous Integration
+- (**deps**) update wittdennis/pipelines action to v2.0.80 - ([f4a68c0](https://github.com/wittdennis/ansible-role-alpine-distro-upgrade/commit/f4a68c04e750e2fb3fc038f2dd57fe9ef2137133)) - wittdennis-renovate[bot]
+- (**deps**) update wittdennis/pipelines action to v2.0.79 - ([6faa310](https://github.com/wittdennis/ansible-role-alpine-distro-upgrade/commit/6faa310346fe4301a13702b14725edcfdbd042fd)) - wittdennis-renovate[bot]
+- (**deps**) update wittdennis/pipelines action to v2.0.78 - ([fdaa2f6](https://github.com/wittdennis/ansible-role-alpine-distro-upgrade/commit/fdaa2f6dc0a794f44396f8add4bd45c480adbd1a)) - wittdennis-renovate[bot]
+
+- - -
+
 ## [1.0.6](https://github.com/wittdennis/ansible-role-alpine-distro-upgrade/compare/0cd8aae263e4144e79fb8e439caff1f2a497363e..1.0.6) - 2026-12-04
 #### Bug Fixes
 - (**deps**) update alpine docker tag to v3.25 - ([9fc06f7](https://github.com/wittdennis/ansible-role-alpine-distro-upgrade/commit/9fc06f778af8bdbc0e93b0f382ab4bffa7dd68f6)) - wittdennis-renovate[bot]
